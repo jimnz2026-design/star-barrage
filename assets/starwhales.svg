@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="192" viewBox="0 0 640 96">
+  <defs>
+    <linearGradient id="skin" x2=".27" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#d6d3ff"/><stop offset=".23" stop-color="#a79aee"/><stop offset=".55" stop-color="#776dcc"/><stop offset=".82" stop-color="#53478b"/><stop offset="1" stop-color="#342f65"/>
+    </linearGradient>
+    <linearGradient id="adult" x2=".35" y2="1">
+      <stop stop-color="#9fcde7"/><stop offset=".28" stop-color="#7792c6"/><stop offset=".64" stop-color="#4b639b"/><stop offset="1" stop-color="#373660"/>
+    </linearGradient>
+    <linearGradient id="belly" x2=".2" y2="1">
+      <stop stop-color="#fff0d9"/><stop offset=".52" stop-color="#f4c6cd"/><stop offset="1" stop-color="#af92b3"/>
+    </linearGradient>
+    <linearGradient id="fin" x2=".65" y2="1">
+      <stop stop-color="#b8a9eb"/><stop offset=".58" stop-color="#796ac4"/><stop offset="1" stop-color="#493c79"/>
+    </linearGradient>
+    <linearGradient id="iris" x2=".18" y2="1">
+      <stop stop-color="#171832"/><stop offset=".6" stop-color="#252843"/><stop offset=".84" stop-color="#436079"/><stop offset="1" stop-color="#80bcbf"/>
+    </linearGradient>
+    <path id="star" d="M0 -5 Q1 -1 4 0 Q1 1 0 5 Q-1 1 -4 0 Q-1 -1 0 -5Z"/>
+  </defs>
+  <!-- Calf, facing right. The pale underside turns up into its cheek. -->
+  <g stroke-linejoin="round" stroke-linecap="round">
+    <path d="M18 51 Q22 40 35 32 Q47 24 51 19 Q52 12 46 8 Q58 7 66 17 Q80 12 94 19 Q111 25 114 43 Q125 49 118 60 Q107 78 81 80 Q49 83 32 68 Q23 60 15 58Z" fill="url(#skin)" stroke="#342e58" stroke-width="2.7"/>
+    <path d="M20 55 Q41 68 59 63 Q78 60 86 55 Q101 49 118 49 Q124 56 111 68 Q99 79 78 78 Q41 80 29 64Z" fill="url(#belly)"/>
+    <path d="M51 12 Q61 13 65 21 Q83 16 94 21" fill="none" stroke="#e3ddff" stroke-width="2.4"/>
+    <path d="M33 42 Q39 34 49 31" fill="none" stroke="#c8b6ef" stroke-width="2.6"/>
+    <path d="M91 67 Q101 72 110 61" fill="none" stroke="#6d5268" stroke-width="2.2"/>
+    <path d="M108 45 Q111 43 114 45" fill="none" stroke="#5e517b" stroke-width="2"/>
+    <ellipse cx="84" cy="60" rx="6" ry="2.6" fill="#e5a9b3"/>
+    <g fill="#fff0c1"><use href="#star" transform="translate(43 42)"/><circle cx="52" cy="38" r="1.8"/><circle cx="35" cy="49" r="1.6"/></g>
+  </g>
+  <!-- The mother has a swept crest, a longer jaw and a constellation along her back. -->
+  <g transform="translate(128)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 48 Q37 34 49 26 Q53 19 43 9 Q60 8 71 20 Q91 15 105 28 Q116 38 115 46 Q126 49 120 58 Q109 76 83 77 Q43 79 28 63 Q18 56 12 55Z" fill="url(#adult)" stroke="#292d51" stroke-width="2.4"/>
+    <path d="M20 55 Q55 66 80 56 Q99 49 120 50 Q122 57 112 65 Q99 76 79 75 Q40 76 27 61Z" fill="url(#belly)"/>
+    <path d="M49 13 Q61 14 70 24 Q87 18 98 25 M37 37 Q45 32 50 29" fill="none" stroke="#bcdce8" stroke-width="2.2"/>
+    <path d="M88 65 Q102 69 114 58 M68 69 Q77 71 84 70" fill="none" stroke="#806d87" stroke-width="1.8"/>
+    <g fill="#fff0c1"><use href="#star" transform="translate(45 43)"/><use href="#star" transform="translate(59 35) scale(.72)"/><circle cx="35" cy="48" r="1.7"/><circle cx="52" cy="40" r="1.5"/><circle cx="66" cy="31" r="1.4"/></g>
+    <path d="M108 44 Q112 42 115 44" fill="none" stroke="#384260" stroke-width="2"/>
+  </g>
+  <!-- Tail joint at (84,51). One high and one low fluke read in profile. -->
+  <g transform="translate(256)" stroke-linejoin="round">
+    <path d="M93 44 Q73 47 61 40 Q44 27 29 26 Q32 42 50 49 Q39 48 26 59 Q39 69 55 63 Q67 56 73 57 Q84 59 95 54Z" fill="url(#fin)" stroke="#38325f" stroke-width="2.4"/>
+    <path d="M32 29 Q45 30 55 43 Q41 38 35 36Z M31 58 Q40 55 48 54 Q41 61 34 62Z" fill="#bdb0ef"/>
+  </g>
+  <!-- Near flipper, articulated at (70,39). -->
+  <g transform="translate(384)">
+    <path d="M78 41 C76 49 63 62 46 69 Q38 72 40 65 Q43 51 59 38 Q69 31 78 41Z" fill="url(#fin)" stroke="#49416a" stroke-width="2.3"/>
+    <path d="M68 38 Q55 44 46 59 Q50 48 58 41Z" fill="#c1b6ef"/>
+  </g>
+  <!-- A separate eye lets the eyelids close without deforming the animal. -->
+  <g transform="translate(512)">
+    <ellipse cx="64" cy="48" rx="9" ry="11.1" fill="#423751"/>
+    <ellipse cx="64.3" cy="47.7" rx="7.6" ry="9.6" fill="url(#iris)"/>
+    <ellipse cx="66.5" cy="43.7" rx="3.1" ry="3.5" fill="#fff8eb"/>
+    <circle cx="61.2" cy="50.7" r="1.35" fill="#c5eff5"/>
+  </g>
+</svg>

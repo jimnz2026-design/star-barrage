@@ -1,0 +1,17 @@
+.godot/
+builds/
+export_credentials.cfg
+.godot_env
+.env
+.env.*
+*.apk
+*.aab
+*.idsig
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.tmp
+Thumbs.db
+.DS_Store
